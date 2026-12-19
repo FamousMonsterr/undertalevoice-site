@@ -6,11 +6,25 @@
 <atom:link href="https://famousmonsterr.github.io/undertalevoice-site/feed-ru.xml" rel="self" type="application/rss+xml"/>
 <description>Undertale speaks in text and 8-bit beeps. This project plans real voices for it, starting in Russian.</description>
 <language>ru</language>
-<lastBuildDate>Sat, 19 Dec 2026 12:58:35 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:07:18 +0000</lastBuildDate>
 <generator>FamousMonsterr site builder</generator>
 <category>game:undertale</category>
 <category>ai-generated</category>
 <category>fan-mod</category>
+<item>
+<title>Что известно об Undertale</title>
+<link>https://famousmonsterr.github.io/undertalevoice-site/#post-what-we-know-ru</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/undertale/what-we-know/ru</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>ru</dc:language>
+<category>game:undertale</category>
+<category>lang:ru</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>Герои говорят восьмибитными пиканьями поверх текста. Сам текст официально существует на двух языках, английском и японском, остальные переводы сделали фанаты. Есть несколько фанатских дубляжей, в основном для YouTube, но признанного голосового мода для игры нет. Игра не патчится уже много лет, её структура хорошо изучена, поэтому мод не сломается от обновлений. Текста немного, герои запоминаются, стримеры её любят. Ограничение одно. Официальных языков всего два, поэтому остальные голосовые пакеты придётся подгонять под фанатские переводы.</description>
+<content:encoded><![CDATA[<p>Герои говорят восьмибитными пиканьями поверх текста. Сам текст официально существует на двух языках, английском и японском, остальные переводы сделали фанаты. Есть несколько фанатских дубляжей, в основном для YouTube, но признанного голосового мода для игры нет. Игра не патчится уже много лет, её структура хорошо изучена, поэтому мод не сломается от обновлений. Текста немного, герои запоминаются, стримеры её любят. Ограничение одно. Официальных языков всего два, поэтому остальные голосовые пакеты придётся подгонять под фанатские переводы.</p>]]></content:encoded>
+</item>
 <item>
 <title>Открылась страница проекта</title>
 <link>https://famousmonsterr.github.io/undertalevoice-site/#post-page-opened-ru</link>

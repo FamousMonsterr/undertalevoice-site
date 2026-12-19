@@ -18,6 +18,21 @@
  ],
  "items": [
   {
+   "id": "https://famousmonsterr.github.io/undertale/what-we-know/ru",
+   "url": "https://famousmonsterr.github.io/undertalevoice-site/#post-what-we-know-ru",
+   "title": "Что известно об Undertale",
+   "language": "ru",
+   "content_html": "<p>Герои говорят восьмибитными пиканьями поверх текста. Сам текст официально существует на двух языках, английском и японском, остальные переводы сделали фанаты. Есть несколько фанатских дубляжей, в основном для YouTube, но признанного голосового мода для игры нет. Игра не патчится уже много лет, её структура хорошо изучена, поэтому мод не сломается от обновлений. Текста немного, герои запоминаются, стримеры её любят. Ограничение одно. Официальных языков всего два, поэтому остальные голосовые пакеты придётся подгонять под фанатские переводы.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:undertale",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
    "id": "https://famousmonsterr.github.io/undertale/page-opened/ru",
    "url": "https://famousmonsterr.github.io/undertalevoice-site/#post-page-opened-ru",
    "title": "Открылась страница проекта",
@@ -27,6 +42,21 @@
    "tags": [
     "game:undertale",
     "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/undertale/what-we-know/en",
+   "url": "https://famousmonsterr.github.io/undertalevoice-site/#post-what-we-know-en",
+   "title": "What we know about Undertale",
+   "language": "en",
+   "content_html": "<p>Characters speak in 8-bit beeps over text. The text itself exists officially in two languages, English and Japanese. The rest are fan translations. A few fan dub projects exist, mostly for YouTube, but there is no recognized voice mod for the game. The game has not been patched for years and its structure is well studied, so a mod would not break with updates. The text is short, the characters are memorable, and streamers love the game. There is one limit. With only two official languages, the other voice packs would have to be matched to fan translations.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:undertale",
+    "lang:en",
     "type:status",
     "ai-generated",
     "fan-mod"
