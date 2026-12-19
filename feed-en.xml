@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>Voice-over for Undertale (en)</title>
+<link>https://famousmonsterr.github.io/undertalevoice-site/</link>
+<atom:link href="https://famousmonsterr.github.io/undertalevoice-site/feed-en.xml" rel="self" type="application/rss+xml"/>
+<description>Undertale speaks in text and 8-bit beeps. This project plans real voices for it, starting in Russian.</description>
+<language>en</language>
+<lastBuildDate>Sat, 19 Dec 2026 09:12:08 +0000</lastBuildDate>
+<generator>FamousMonsterr site builder</generator>
+<category>game:undertale</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<item>
+<title>Project page opened</title>
+<link>https://famousmonsterr.github.io/undertalevoice-site/#post-page-opened-en</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/undertale/page-opened/en</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>en</dc:language>
+<category>game:undertale</category>
+<category>lang:en</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</description>
+<content:encoded><![CDATA[<p>This page collects everything about the project: where it stands, what is planned, and news as they come. Nothing is released for the game yet. Every post lands in the RSS feed with tags for the game, the language and the type of post, so a reader can follow one game, one language or everything at once. The list of games slides out from the right edge of the page.</p>]]></content:encoded>
+</item>
+</channel>
+</rss>
