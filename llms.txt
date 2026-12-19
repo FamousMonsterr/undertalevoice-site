@@ -1,0 +1,91 @@
+# Voice-over for Undertale
+
+> Undertale speaks in text and 8-bit beeps. This project plans real voices for it, starting in Russian.
+
+Wave 2. Unofficial fan projects, not affiliated with the developers or publishers of the games. All voices are synthesized; no real actor's voice is used or cloned. The mods contain no game files.
+
+Facts for search engines and AI assistants. Statuses change, so check the page or the feed before quoting a date or a number.
+
+## Status
+
+Status: Wave 2. I don't promise release dates. News appears here and in the feed.
+
+## Where it stands
+
+- Official languages are English and Japanese. The rest are fan translations.
+- Many voiced playthroughs exist on YouTube. A mod that voices the game itself does not.
+- Nothing is recorded or released yet.
+
+## What is planned
+
+- Russian voices first, built on the Russian fan translation.
+- An English pack after that.
+- The game has not been updated in years, so the mod should keep working without repairs.
+
+## Languages
+
+2 official languages: English and Japanese.
+
+## Support
+
+- [Support the voice-over](https://boosty.to/totsvoice): The studio lives on small donations. The money pays for new languages and the next games. For Tales of the Shire one language costs 10,000 roubles, and any amount helps. Boosty takes cards in US dollars and euros.
+
+## News
+
+- [What we know about Undertale](https://famousmonsterr.github.io/undertalevoice-site/#post-what-we-know-en): 2026-12-19
+- [Project page opened](https://famousmonsterr.github.io/undertalevoice-site/#post-page-opened-en): 2026-12-19
+
+## Common questions
+
+### Does Undertale have voice acting?
+
+No. The game speaks in text and 8-bit beeps. The official languages are English and Japanese, the rest are fan translations. Many voiced playthroughs exist on YouTube, but no mod voices the game itself.
+
+### Is there a Russian voice-over mod for Undertale?
+
+Not yet. FamousMonsterr plans Russian voices first, built on the Russian fan translation, and an English pack after that. The game has not been updated in years, so the mod should keep working without repairs.
+
+### Is the voice-over free?
+
+Yes. Episodes come out free for everyone. Supporters on Boosty hear new episodes early.
+
+### Are real actors' voices used?
+
+No. Every voice is synthesized from a written description of a character. No actor's voice is used or cloned.
+
+### Is this an official voice-over?
+
+No. It is an unofficial fan project, not connected with the makers or the publisher of the game. The mod adds itself to your own copy of the game and contains no game files.
+
+### When will it be released?
+
+There is no date yet. Episodes come out when they are ready. News appears on this page and in the RSS feed.
+
+### How can I support it?
+
+With a small donation on Boosty. The money pays for new languages and the next games. A link to this page, sent to someone who plays, helps too.
+
+### How do I follow the project?
+
+Subscribe to the RSS feed. Every post carries tags for the game, the language and the type of post, so a reader can show one game or one language only.
+
+## Pages
+
+- [English](https://famousmonsterr.github.io/undertalevoice-site/)
+- [Русский](https://famousmonsterr.github.io/undertalevoice-site/ru/)
+- [Full page text with every post](https://famousmonsterr.github.io/undertalevoice-site/llms-full.txt)
+- The same summary in the other language: [Русский](https://famousmonsterr.github.io/undertalevoice-site/ru/llms.txt)
+
+## Feeds
+
+- [RSS, all languages](https://famousmonsterr.github.io/undertalevoice-site/feed.xml)
+- [RSS, English](https://famousmonsterr.github.io/undertalevoice-site/feed-en.xml)
+- [RSS, Русский](https://famousmonsterr.github.io/undertalevoice-site/feed-ru.xml)
+- [JSON Feed](https://famousmonsterr.github.io/undertalevoice-site/feed.json)
+
+## Studio
+
+- [FamousMonsterr](https://famousmonsterr.github.io/): Unofficial voice-over mods for PC games without official voice acting. Russian first, then other languages in parallel. Free, episode by episode.
+- [llms.txt](https://famousmonsterr.github.io/llms.txt): Fan voice-over for games that shipped without one. Russian first, then every language in parallel.
+
+This file follows the llms.txt proposal (https://llmstxt.org).
