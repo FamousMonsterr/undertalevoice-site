@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Виньетка раздела «Поддержка»: каменная ниша в фиолетовых руинах со светящимися кристаллами, тёплым домашним пирогом на клетчатой салфетке, запечатанным письмом с сердечком и золотыми цветами. -->
+  <defs>
+    <linearGradient id="ut-fund-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c2144"/>
+      <stop offset="100%" stop-color="#1b142d"/>
+    </linearGradient>
+    <radialGradient id="ut-fund-cglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7ce2f0" stop-opacity="0.58"/>
+      <stop offset="60%" stop-color="#3baec0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#3baec0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ut-fund-warm" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe599" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#e6b437" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#ut-fund-bg)"/>
+
+  <!-- фоновые швы арочной ниши -->
+  <g stroke="#231b32" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M126 368 V210 A274 176 0 0 1 674 210 V368 Z" fill="#473669"/>
+    <path d="M156 368 V218 A244 150 0 0 1 644 218 V368 Z" fill="#352652"/>
+    <g stroke="#5e4986" stroke-width="1.6" opacity="0.55">
+      <path d="M162 204 H638 M156 260 H644 M156 314 H644"/>
+      <path d="M268 112 V204 M400 76 V204 M532 112 V204"/>
+      <path d="M220 204 V260 M360 204 V260 M500 204 V260 M596 204 V260"/>
+      <path d="M294 260 V314 M436 260 V314 M556 260 V314"/>
+    </g>
+
+    <!-- сияние кристаллов и тёплый ореол над пирогом -->
+    <circle cx="212" cy="242" r="126" fill="url(#ut-fund-cglow)" stroke="none"/>
+    <circle cx="598" cy="238" r="108" fill="url(#ut-fund-cglow)" stroke="none"/>
+    <circle cx="352" cy="276" r="112" fill="url(#ut-fund-warm)" stroke="none"/>
+
+    <!-- левая друза кристаллов на полке -->
+    <polygon points="184,362 174,274 202,226 226,276 220,362" fill="#3baec0"/>
+    <polygon points="202,226 226,276 208,362 194,362" fill="#9ff0fa" stroke="none"/>
+    <polygon points="184,362 174,274 202,226 226,276 220,362" fill="none"/>
+    <polygon points="154,362 146,314 168,284 184,316 178,362" fill="#5ecde0"/>
+
+    <!-- правые кристаллы -->
+    <polygon points="592,362 586,282 612,240 634,284 624,362" fill="#3baec0"/>
+    <polygon points="612,240 634,284 614,362 602,362" fill="#96eef9" stroke="none"/>
+    <polygon points="592,362 586,282 612,240 634,284 624,362" fill="none"/>
+    <polygon points="626,362 642,320 662,298 670,328 652,362" fill="#67d5e7"/>
+
+    <!-- массивная каменная полка -->
+    <rect x="0" y="362" width="800" height="32" fill="#8b75b5"/>
+    <path d="M0 394 H800 V500 H0 Z" fill="#5b4782"/>
+    <path d="M0 362 H800" stroke="#c7b8e2" stroke-width="2"/>
+    <path d="M120 394 V500 M310 394 V500 M520 394 V500 M690 394 V500" stroke="#3c2c5a" stroke-width="2"/>
+
+    <!-- клетчатая салфетка под пирогом -->
+    <polygon points="222,362 472,362 504,404 198,404" fill="#fcf6e8"/>
+    <path d="M250 362 L238 404 M296 362 L288 404 M344 362 L344 404 M394 362 L400 404 M440 362 L452 404" stroke="#d4556d" stroke-width="4" opacity="0.45"/>
+    <path d="M214 378 H482 M206 392 H494" stroke="#d4556d" stroke-width="3" opacity="0.35"/>
+    <polygon points="222,362 472,362 504,404 198,404" fill="none" stroke="#231b32" stroke-width="2.4"/>
+
+    <!-- тёплый домашний пирог в керамической форме -->
+    <path d="M258 340 H434 L420 374 H272 Z" fill="#f7eedb"/>
+    <path d="M254 340 H438" stroke="#c48e18" stroke-width="4"/>
+    <path d="M256 340 C268 308 306 292 346 292 C386 292 424 308 436 340 Z" fill="#d99642"/>
+    <!-- плетёная корочка пирога -->
+    <path d="M284 316 C318 302 374 302 408 316" fill="none" stroke="#8f5416" stroke-width="2.6"/>
+    <path d="M272 332 C312 316 380 316 420 332" fill="none" stroke="#8f5416" stroke-width="2.6"/>
+    <path d="M312 296 L300 338 M346 292 L346 338 M380 296 L392 338" stroke="#8f5416" stroke-width="2.4"/>
+    <!-- лёгкий пар над пирогом -->
+    <g fill="none" stroke="#fff9e8" stroke-width="3.2" opacity="0.78">
+      <path d="M318 274 c-10-16 10-28 0-44"/>
+      <path d="M352 268 c-10-16 10-30 0-46"/>
+      <path d="M386 276 c-8-14 8-26 0-40"/>
+    </g>
+
+    <!-- запечатанное письмо справа на полке -->
+    <g transform="translate(476 312) rotate(5)">
+      <rect x="0" y="0" width="120" height="78" rx="6" fill="#fffdf6"/>
+      <path d="M4 4 L60 44 L116 4" fill="none" stroke="#b39bd9" stroke-width="2.6"/>
+      <path d="M4 74 L44 38 M116 74 L76 38" fill="none" stroke="#d8cee8" stroke-width="2"/>
+      <!-- восковая печать с сердечком -->
+      <circle cx="60" cy="43" r="14" fill="#d4556d"/>
+      <path d="M60 49 S52 44 52 39.5 A4 4 0 0 1 60 38 A4 4 0 0 1 68 39.5 C68 44 60 49 60 49 Z" fill="#fffdf6" stroke="none"/>
+    </g>
+
+    <!-- золотые цветы у подножия переднего края полки -->
+    <g stroke="#231b32" stroke-width="2">
+      <g transform="translate(132 418) scale(0.95)">
+        <circle cx="0" cy="-12" r="8" fill="#f5c84c"/>
+        <circle cx="11" cy="-4" r="8" fill="#f5c84c"/>
+        <circle cx="7" cy="10" r="8" fill="#e6b437"/>
+        <circle cx="-7" cy="10" r="8" fill="#e6b437"/>
+        <circle cx="-11" cy="-4" r="8" fill="#fae07c"/>
+        <circle cx="0" cy="0" r="5" fill="#9c6a12"/>
+      </g>
+      <g transform="translate(684 422) scale(0.88)">
+        <circle cx="0" cy="-12" r="8" fill="#fae07c"/>
+        <circle cx="11" cy="-4" r="8" fill="#f5c84c"/>
+        <circle cx="7" cy="10" r="8" fill="#e6b437"/>
+        <circle cx="-7" cy="10" r="8" fill="#e6b437"/>
+        <circle cx="-11" cy="-4" r="8" fill="#f5c84c"/>
+        <circle cx="0" cy="0" r="5" fill="#9c6a12"/>
+      </g>
+    </g>
+
+    <!-- звёздочки-искры -->
+    <g fill="#fffdf8" stroke="none">
+      <path d="M276 154 l4 10 10 4 -10 4 -4 10 -4-10 -10-4 10-4z"/>
+      <path d="M518 140 l3 8 8 3 -8 3 -3 8 -3-8 -8-3 8-3z" fill="#7ce2f0"/>
+      <path d="M412 104 l3 7 7 3 -7 3 -3 7 -3-7 -7-3 7-3z" fill="#f5ca5c"/>
+    </g>
+  </g>
+</svg>

@@ -52,6 +52,30 @@ The list of games slides out from the right edge of the page.
 
 ## Common questions
 
+### Will the voice-over be free?
+
+Yes. Finished voice packs will come out free for everyone. The studio fundraiser is open on Boosty with a dedicated goal for Undertale, and a subscription is pure support with no early access or closed builds.
+
+### Is this an official voice-over?
+
+No. This is an unofficial fan project made by one person together with an AI agent, not connected with the developer or publisher of the game.
+
+### Are real actors' voices used or cloned?
+
+No. Every voice is synthesized from a written description of the character. No real actor's voice is taken or cloned.
+
+### Why does Russian come before English?
+
+The project starts with a Russian pack built on the third-party Russian fan translation, followed by an English pack on the official English text. Other languages would also need matching to fan translations because only English and Japanese are official.
+
+### When will it be released and will updates break it?
+
+I do not promise release dates, so progress appears on this page and in the feeds as milestones finish. Undertale has not been patched in years and its structure is well studied, so a mod should keep working without repairs.
+
+### Does the mod contain game files?
+
+No. The studio's mods contain no game files and install on top of your own copy of the game on PC.
+
 ### Does Undertale have voice acting?
 
 No. The game speaks in text and 8-bit beeps. The official languages are English and Japanese, the rest are fan translations. Many voiced playthroughs exist on YouTube, but no mod voices the game itself.
@@ -59,30 +83,6 @@ No. The game speaks in text and 8-bit beeps. The official languages are English 
 ### Is there a Russian voice-over mod for Undertale?
 
 Not yet. FamousMonsterr plans Russian voices first, built on the Russian fan translation, and an English pack after that. The game has not been updated in years, so the mod should keep working without repairs.
-
-### Is the voice-over free?
-
-Yes. Episodes come out free for everyone. A subscription on Boosty is support only, with no closed materials and no early access.
-
-### Are real actors' voices used?
-
-No. Every voice is synthesized from a written description of a character. No actor's voice is used or cloned.
-
-### Is this an official voice-over?
-
-No. It is an unofficial fan project, not connected with the makers or the publisher of the game. The mod adds itself to your own copy of the game and contains no game files.
-
-### When will it be released?
-
-There is no date yet. Episodes come out when they are ready. News appears on this page and in the RSS feed.
-
-### How can I support it?
-
-With a small donation on Boosty; the fundraiser is already open. The money pays for new languages and the next games. A link to this page, sent to someone who plays, helps too.
-
-### How do I follow the project?
-
-Subscribe to the RSS feed. Every post carries tags for the game, the language and the type of post, so a reader can show one game or one language only.
 
 ## Pages
 

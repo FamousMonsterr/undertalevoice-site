@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Виньетка раздела «Демо»: подземный дворик из фиолетового тёсаного камня, арка со ступенями, золотые цветы под лучом света, друза бирюзовых кристаллов и звуковые дуги. -->
+  <defs>
+    <linearGradient id="ut-demo-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3eef9"/>
+      <stop offset="58%" stop-color="#dfd5f0"/>
+      <stop offset="100%" stop-color="#cbbbe6"/>
+    </linearGradient>
+    <linearGradient id="ut-demo-beam" x1="0.2" y1="0" x2="0.65" y2="1">
+      <stop offset="0%" stop-color="#fff9e2" stop-opacity="0.92"/>
+      <stop offset="55%" stop-color="#fdf0bf" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#fdf0bf" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ut-demo-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7ce2f0" stop-opacity="0.62"/>
+      <stop offset="55%" stop-color="#3baec0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#3baec0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#ut-demo-bg)"/>
+
+  <!-- дальняя стена из тёсаного камня -->
+  <g stroke="#231b32" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 120 H800 V350 H0 Z" fill="#b7a4d6"/>
+    <!-- швы каменной кладки -->
+    <g stroke="#6c5794" stroke-width="1.8" opacity="0.55">
+      <path d="M0 165 H800 M0 212 H800 M0 258 H800 M0 304 H800"/>
+      <path d="M90 120 V165 M250 120 V165 M610 120 V165 M730 120 V165"/>
+      <path d="M160 165 V212 M550 165 V212 M680 165 V212"/>
+      <path d="M60 212 V258 M200 212 V258 M620 212 V258 M760 212 V258"/>
+      <path d="M120 258 V304 M580 258 V304 M705 258 V304"/>
+    </g>
+
+    <!-- верхний карниз руин -->
+    <rect x="0" y="96" width="800" height="26" fill="#9a84c2"/>
+    <path d="M0 109 H800" stroke="#6c5794" stroke-width="1.6"/>
+    <rect x="34" y="66" width="66" height="30" fill="#a792cb"/>
+    <rect x="116" y="78" width="52" height="18" fill="#a792cb"/>
+    <rect x="640" y="72" width="74" height="24" fill="#a792cb"/>
+
+    <!-- полукруглая арка в центре-слева -->
+    <path d="M232 346 V226 A114 114 0 0 1 460 226 V346 Z" fill="#826ba9"/>
+    <path d="M254 346 V228 A92 92 0 0 1 438 228 V346 Z" fill="#f9f3e2"/>
+    <!-- замковый камень и радиальные швы арки -->
+    <path d="M332 110 H360 L355 138 H337 Z" fill="#c7b8e2"/>
+    <path d="M276 146 L292 166 M244 186 L264 196 M416 146 L400 166 M448 186 L428 196" stroke="#5b4682" stroke-width="2"/>
+    <!-- мягкий тёплый проём внутри арки -->
+    <path d="M254 346 V278 C292 252 336 246 372 258 C402 268 422 282 438 292 V346 Z" fill="#efe6cf" stroke="none"/>
+    <!-- ступени в проёме арки -->
+    <rect x="262" y="316" width="168" height="16" fill="#d3c5ea"/>
+    <rect x="246" y="332" width="200" height="18" fill="#c4b2e2"/>
+
+    <!-- мягкий косой луч света сверху -->
+    <polygon points="180,0 385,0 590,460 110,460" fill="url(#ut-demo-beam)" stroke="none"/>
+
+    <!-- каменный пол дворика -->
+    <path d="M0 346 H800 V500 H0 Z" fill="#cfc1e8"/>
+    <path d="M0 346 H800" stroke="#231b32" stroke-width="3"/>
+    <!-- дорожка из крупных плит -->
+    <polygon points="222,350 470,350 560,500 120,500" fill="#e5ddf4" stroke="#8a74b0" stroke-width="2"/>
+    <path d="M196 392 H494 M162 442 H524" stroke="#8a74b0" stroke-width="2"/>
+    <path d="M300 350 L282 392 M392 350 L414 392 M242 392 L222 442 M352 392 L352 442 M460 392 L486 442 M310 442 L302 500 M430 442 L446 500" stroke="#8a74b0" stroke-width="1.8"/>
+
+    <!-- свежие листья мха у основания стены -->
+    <path d="M40 346 c12-20 42-22 54-2 10-12 34-12 44 2 Z" fill="#5e946e"/>
+    <path d="M498 346 c10-16 32-18 42-2 12-10 30-10 38 2 Z" fill="#5e946e"/>
+    <path d="M226 112 c-4 28 8 44 20 58" fill="none" stroke="#487857" stroke-width="3"/>
+    <ellipse cx="222" cy="134" rx="7" ry="4" fill="#6da37c" transform="rotate(-25 222 134)" stroke-width="1.8"/>
+    <ellipse cx="238" cy="152" rx="7" ry="4" fill="#6da37c" transform="rotate(28 238 152)" stroke-width="1.8"/>
+
+    <!-- каменная скамья справа-сзади -->
+    <rect x="498" y="310" width="154" height="16" rx="4" fill="#a893cd"/>
+    <rect x="514" y="326" width="22" height="32" fill="#8d76b7"/>
+    <rect x="614" y="326" width="22" height="32" fill="#8d76b7"/>
+
+    <!-- свечение бирюзовых эхо-кристаллов -->
+    <circle cx="590" cy="340" r="118" fill="url(#ut-demo-glow)" stroke="none"/>
+
+    <!-- расходящиеся звуковые дуги от кристаллов -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M518 230 a56 56 0 0 0 -16 74" stroke="#2d8898" stroke-width="4.5"/>
+      <path d="M492 204 a92 92 0 0 0 -24 114" stroke="#5b3ca0" stroke-width="4" opacity="0.82"/>
+      <path d="M462 178 a130 130 0 0 0 -30 156" stroke="#c48e18" stroke-width="3.4" opacity="0.72"/>
+    </g>
+
+    <!-- друза светящихся бирюзовых кристаллов справа -->
+    <polygon points="552,386 534,316 562,272 586,312 582,386" fill="#47c1d4"/>
+    <polygon points="562,272 586,312 572,386 560,386" fill="#8be8f5" stroke="none"/>
+    <polygon points="552,386 534,316 562,272 586,312 582,386" fill="none"/>
+
+    <polygon points="582,390 592,286 622,238 646,294 632,390" fill="#2d9cb0"/>
+    <polygon points="622,238 646,294 614,390 596,390" fill="#9ff0fa" stroke="none"/>
+    <polygon points="582,390 592,286 622,238 646,294 632,390" fill="none"/>
+
+    <polygon points="626,392 648,332 678,302 688,342 666,394" fill="#5fd0e2"/>
+    <polygon points="678,302 688,342 658,392 642,392" fill="#b4f5fc" stroke="none"/>
+    <polygon points="626,392 648,332 678,302 688,342 666,394" fill="none"/>
+
+    <!-- основание земли под кристаллами -->
+    <ellipse cx="604" cy="398" rx="88" ry="18" fill="#826ba9"/>
+
+    <!-- поляна золотых цветов слева и на переднем плане -->
+    <g>
+      <path d="M126 420 c18-24 62-28 96-14 c26-10 66-4 80 18 c14 22-12 42-48 40 c-48 10-124 2-128-22 z" fill="#588f68"/>
+      <path d="M40 452 c24-22 72-24 102-8 c22-6 48 6 48 24 c0 18-32 28-80 24 c-44 4-82-12-70-40 z" fill="#4b7d5a"/>
+    </g>
+
+    <!-- золотые пятилепестковые цветы -->
+    <g stroke="#231b32" stroke-width="2">
+      <!-- цветок 1 -->
+      <g transform="translate(178 402)">
+        <circle cx="0" cy="-12" r="8" fill="#f5c84c"/>
+        <circle cx="11" cy="-4" r="8" fill="#f5c84c"/>
+        <circle cx="7" cy="10" r="8" fill="#e6b437"/>
+        <circle cx="-7" cy="10" r="8" fill="#e6b437"/>
+        <circle cx="-11" cy="-4" r="8" fill="#f5c84c"/>
+        <circle cx="0" cy="0" r="5" fill="#9c6a12"/>
+      </g>
+      <!-- цветок 2 -->
+      <g transform="translate(242 424) scale(0.84)">
+        <circle cx="0" cy="-12" r="8" fill="#fae07c"/>
+        <circle cx="11" cy="-4" r="8" fill="#f5c84c"/>
+        <circle cx="7" cy="10" r="8" fill="#e6b437"/>
+        <circle cx="-7" cy="10" r="8" fill="#e6b437"/>
+        <circle cx="-11" cy="-4" r="8" fill="#f5c84c"/>
+        <circle cx="0" cy="0" r="5" fill="#9c6a12"/>
+      </g>
+      <!-- цветок 3 -->
+      <g transform="translate(114 446) scale(0.92)">
+        <circle cx="0" cy="-12" r="8" fill="#f5c84c"/>
+        <circle cx="11" cy="-4" r="8" fill="#fae07c"/>
+        <circle cx="7" cy="10" r="8" fill="#e6b437"/>
+        <circle cx="-7" cy="10" r="8" fill="#e6b437"/>
+        <circle cx="-11" cy="-4" r="8" fill="#f5c84c"/>
+        <circle cx="0" cy="0" r="5" fill="#9c6a12"/>
+      </g>
+      <!-- цветок 4 -->
+      <g transform="translate(206 456) scale(0.66)">
+        <circle cx="0" cy="-12" r="8" fill="#fae07c"/>
+        <circle cx="11" cy="-4" r="8" fill="#f5c84c"/>
+        <circle cx="7" cy="10" r="8" fill="#e6b437"/>
+        <circle cx="-7" cy="10" r="8" fill="#e6b437"/>
+        <circle cx="-11" cy="-4" r="8" fill="#f5c84c"/>
+        <circle cx="0" cy="0" r="5" fill="#9c6a12"/>
+      </g>
+      <!-- цветок 5 у кристаллов -->
+      <g transform="translate(706 414) scale(0.76)">
+        <circle cx="0" cy="-12" r="8" fill="#f5c84c"/>
+        <circle cx="11" cy="-4" r="8" fill="#f5c84c"/>
+        <circle cx="7" cy="10" r="8" fill="#e6b437"/>
+        <circle cx="-7" cy="10" r="8" fill="#e6b437"/>
+        <circle cx="-11" cy="-4" r="8" fill="#fae07c"/>
+        <circle cx="0" cy="0" r="5" fill="#9c6a12"/>
+      </g>
+    </g>
+
+    <!-- мелкие четырёхлучевые искры кристаллов -->
+    <g fill="#fffdf8" stroke="#2d8898" stroke-width="1.6">
+      <path d="M518 140 l5 12 12 5 -12 5 -5 12 -5-12 -12-5 12-5z"/>
+      <path d="M708 206 l4 9 9 4 -9 4 -4 9 -4-9 -9-4 9-4z"/>
+      <path d="M168 188 l3 8 8 3 -8 3 -3 8 -3-8 -8-3 8-3z" stroke="#c48e18"/>
+    </g>
+  </g>
+</svg>
